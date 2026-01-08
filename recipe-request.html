@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>recipe request</title>
+    <link rel="stylesheet" href="../css/style.css"> <!-- קישור לקובץ CSS -->
+    <link rel="icon" type="icon" href="../images/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Potta+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Potta+One&family=Satisfy&display=swap" rel="stylesheet">
+</head>
+<body >
+        <!-- תפריט ניווט -->
+        <header class="navbar">
+            <nav>
+                <ul>
+                    <!-- קישורים לכל חלק באתר -->
+                    <li><a href="../html/home.html"><img id="narvar-icon" src="../images/icon.png" alt=""></a></li>
+                    <li><a href="../html/cakes.html">Cakes</a></li>
+                    <li><a href="../html/cookies.html">Cookies</a></li>
+                    <li><a href="../html/ice-cream.html">Ice Cream</a></li>
+                    <li><a href="../html/milkshake.html">Milk shakes</a></li>
+                    <li><a href="../html/recipe-request.html">Recipe Request</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- טופס הזמנה -->
+    <div id="order">
+        <form action="../html/Recipe Request/approval.html">
+        <h1>Order a custom recipe:</h1>
+        <label >First name:</label><br>
+        <input type="text" required /><br>
+        <label>Last name:</label><br>
+        <input type="text"/><br>
+        <label></label>Recipe type:</label><br>
+        <input type="radio" name="resepy type"/>
+        <label for="">ice cream</label><br>
+        <input type="radio" name="resepy type"/>
+        <label >Cakes</label><br>
+        <input type="radio" name="resepy type"/>
+        <label >Cookies</label><br>
+        <input type="radio" name="resepy type"/>
+        <label >Milkshake</label><br>
+        <label>Email:</label><br>
+        <input type="email" pattern="[a-z]+@[a-z]+\.(com|org|il)$" required><br>
+        <label>password:</label><br>
+        <input type="password" required><br>
+        <lebel>The date you would like to receive the recipe:</lebel><br>
+        <input type="date"><br>
+        <label>Notes:</label><br>
+        <textarea rows="6" cols="25" ></textarea><br>
+        <input type="reset" value="Form cleaning">
+        <button type="submit">Send</button>
+    </form></div>
+            <!-- כל הזכויות שמורות -->
+            <div class="detail">
+                <p>☎️To contact us:<br>
+                    Phone number: 053-4167064.<br>
+                    Email: saramauda06@gmail.com.<br>
+                    All rights reserved © [2024] [Dream Desserts]<br>
+                    The site is intended for sharing recipes and culinary knowledge only. The content on the site may not be copied, distributed or used without prior written permission.</p>
+            </div> 
+</body>
+</html>
